@@ -1,0 +1,87 @@
+
+@media (max-width: 1024px) {
+  .container {
+    width: 80%;
+  }
+  .profile-data .info {
+    gap: 20px;
+  }
+  .repositories h2, .events h2 {
+    font-size: 28px;
+  }
+}
+
+/* Tablets (até 768px) */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .profile-data .info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-data .info img {
+    width: 140px;
+  }
+
+  .profile-data .info .data {
+    text-align: center;
+  }
+
+  .repositories h2, .events h2 {
+    font-size: 24px;
+  }
+  .container header #input-search {
+    max-width: 300px;
+}
+}
+/* Smartphones médios (até 480px) */
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .profile-data .info img {
+    width: 120px;
+  }
+
+  .repositories ul {
+    grid-template-columns: 1fr; /* Repositórios em 1 coluna */
+  }
+
+  .repositories ul li {
+    width: 80%;
+  }
+
+  .repositories h2, .events  h2  {
+    font-size: 1rem;
+    
+  }
+  .container header #input-search {
+    max-width: 200px;
+  }
+}
+
+/* Smartphones pequenos (até 360px) */
+@media (max-width: 360px) {
+  .profile-data .info img {
+    width: 100px;
+  }
+
+  .profile-data .info .data h1 {
+    font-size: 18px;
+  }
+
+  .profile-data .info .data p {
+    font-size: 12px;
+  }
+
+  .repositories h2, .events h2 {
+    font-size: 18px;
+  }
+  
+}
